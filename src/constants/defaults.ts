@@ -1,0 +1,66 @@
+import type { AppState } from '@/types'
+
+export const DEFAULT_STATE: AppState = {
+  profile: {
+    name: '선생님',
+    title: '선생님',
+    school: '○○중학교',
+    subject: '수학',
+    grade: 2,
+    classNumber: 3,
+  },
+  timetableCells: [
+    { id: '1', day: 'MON', period: 1, subject: '국어', color: '#FDA4AF' },
+    { id: '2', day: 'MON', period: 2, subject: '수학', color: '#93C5FD' },
+    { id: '3', day: 'MON', period: 3, subject: '영어', color: '#86EFAC' },
+    { id: '4', day: 'MON', period: 4, subject: '과학', color: '#FCD34D' },
+    { id: '5', day: 'TUE', period: 1, subject: '사회', color: '#C4B5FD' },
+    { id: '6', day: 'TUE', period: 2, subject: '수학', color: '#93C5FD' },
+    { id: '7', day: 'TUE', period: 3, subject: '체육', color: '#6EE7B7' },
+    { id: '8', day: 'TUE', period: 4, subject: '국어', color: '#FDA4AF' },
+    { id: '9', day: 'WED', period: 1, subject: '영어', color: '#86EFAC' },
+    { id: '10', day: 'WED', period: 2, subject: '음악', color: '#FCA5A5' },
+    { id: '11', day: 'WED', period: 3, subject: '수학', color: '#93C5FD' },
+    { id: '12', day: 'WED', period: 4, subject: '미술', color: '#A5F3FC' },
+    { id: '13', day: 'THU', period: 1, subject: '도덕', color: '#FDE68A' },
+    { id: '14', day: 'THU', period: 2, subject: '국어', color: '#FDA4AF' },
+    { id: '15', day: 'THU', period: 3, subject: '과학', color: '#FCD34D' },
+    { id: '16', day: 'THU', period: 4, subject: '체육', color: '#6EE7B7' },
+    { id: '17', day: 'FRI', period: 1, subject: '영어', color: '#86EFAC' },
+    { id: '18', day: 'FRI', period: 2, subject: '수학', color: '#93C5FD' },
+    { id: '19', day: 'FRI', period: 3, subject: '사회', color: '#C4B5FD' },
+    { id: '20', day: 'FRI', period: 4, subject: '국어', color: '#FDA4AF' },
+  ],
+  timetableConfig: {
+    periodCount: 7,
+    periodStartTimes: ['08:40', '09:40', '10:40', '11:40', '13:30', '14:30', '15:30'],
+  },
+  events: [
+    { id: 'e1', title: '중간고사', date: '2026-05-11', color: 'red', isAllDay: true, category: 'exam' },
+    { id: 'e2', title: '학부모 상담', date: '2026-05-20', color: 'blue', isAllDay: false, category: 'school' },
+  ],
+  todos: [
+    { id: 't1', text: '지속시 끊어 줄비', completed: false, priority: 'medium', createdAt: new Date().toISOString(), tags: [] },
+    { id: 't2', text: '기말고사 원반 출제', completed: false, priority: 'high', createdAt: new Date().toISOString(), tags: [] },
+  ],
+  dailyNotes: {},
+  memos: [
+    { id: 'm1', content: '교무 회의 - 수요일 오후 3시', color: 'yellow', createdAt: new Date().toISOString(), updatedAt: new Date().toISOString(), isPinned: false },
+  ],
+  documents: [],
+  notifications: [],
+  settings: {
+    theme: 'beige',
+    showWeather: true,
+    weatherLat: 37.5665,
+    weatherLon: 126.978,
+    dashboardWidgetVisible: {
+      weeklyTimetable: true,
+      miniCalendar: true,
+      todayNote: true,
+      todoList: true,
+      memo: true,
+      timetableCompact: true,
+    },
+  },
+}
